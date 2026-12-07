@@ -3,7 +3,7 @@ schema_version: 1
 
 context:
   name: fleche
-  version: "0.26.0"
+  version: "0.26.1"
   python_min: "3.11"
 
 recipe:
@@ -12,7 +12,7 @@ recipe:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: d9967bbf18f0fd61c9fff071cee671104f99eae6702e9ce6cc34358819ee524a
+  sha256: 14fabfa61d8656f2a7a3092341f93397d8c2abce4849e553740eff62099bf9d9
 
 build:
   number: 0
