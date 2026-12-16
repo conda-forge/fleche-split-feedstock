@@ -73,7 +73,10 @@ outputs:
           source:
             - tests/
         script:
-          - pytest -m smoke
+          # Only collect tests/smoke: other test modules import numpy, pandas,
+          # ase and fleche-numpy/fleche-pandas at module level and would fail
+          # collection without them.
+          - pytest -m smoke tests/smoke
         requirements:
           run:
             - pytest
